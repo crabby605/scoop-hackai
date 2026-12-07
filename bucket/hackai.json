@@ -1,0 +1,9 @@
+{
+  "version": "0.4.3",
+  "description": "Privacy-friendly tracker for building with AI coding agents",
+  "homepage": "https://github.com/crabby605/hackai",
+  "license": "AGPL-3.0-or-later",
+  "url": "https://github.com/crabby605/hackai/releases/download/v0.4.3/hackai-windows-x86_64.exe",
+  "hash": "08675dffbd2178a38663d5b52286fc581fa1fceb6b3ee05249607465fdc2285d",
+  "bin": [["hackai-windows-x86_64.exe", "hackai"]]
+}
